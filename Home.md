@@ -7,10 +7,6 @@ First, download the mod itself and add it as a reference in your VisualStudio mo
 ![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_19.png)
 ![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_18.png)
 
-Now, add `using AchievementCore;` on the top of your Mod class:
-
-
-
 Adding achievements is quite easy, make sure you have the **Mod_OnMenuLoad** set up.
 
 ![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_20.png)
