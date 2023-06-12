@@ -15,7 +15,7 @@ After you do that, navigate to the **Mod_OnMenuLoad** function, and add the foll
 
 ![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_21.png)
 
-It doesn't have to be so spaced out, I did that for tutorial purposes. Also, you can just create a function and call it **Mod_OnMenuLoad**, doesn't matter as long as it's executed in **Mod_OnMenuLoad**
+There we go! You just added your achievement/achievements! Also, you can just create a seperate function and call it in **Mod_OnMenuLoad**, it doesn't really matter as long as the achievements get added in **Mod_OnMenuLoad**.
 
 Quite easy, isn't it? Triggering achievements is also really easy! all you have to do is put this line anywhere you want to trigger the achievement!
 
