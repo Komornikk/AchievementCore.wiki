@@ -19,7 +19,7 @@ Simple enough, right? Now, it'd be good to trigger your achievement so it's not 
 
 ![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/triggerachievement.png)
 
-One more thing, if you want your mod to not crash it AchievementCore is not present, you need to do a check before any AchievementCore related stuff.
+One more thing, if you want your mod to not crash when AchievementCore is not present, you need to do a check before any AchievementCore related stuff.
 It's as simple, as this: `if (ModLoader.IsModPresent("AchievementCore") //anything AchievementCore related`
 
 That's pretty much it! For any questions, message me on discord (Komornik#6780).
