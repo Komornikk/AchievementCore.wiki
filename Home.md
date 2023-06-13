@@ -13,10 +13,10 @@ Adding achievements is quite easy, make sure you have the **Mod_OnMenuLoad** set
 
 After you do that, navigate to the **Mod_OnMenuLoad** function, and add the following:
 
-![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_21.png)
+![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/achievementcreation.png)
 
-There we go! You just added your achievement/achievements! Also, you can just create a seperate function and call it in **Mod_OnMenuLoad**, it doesn't really matter as long as the achievements get added in **Mod_OnMenuLoad**.
+Simple enough, right? Now, it'd be good to trigger your achievement so it's not locked forever. To do that, you have to do this:
 
-Quite easy, isn't it? Triggering achievements is also really easy! all you have to do is put this line anywhere you want to trigger the achievement!
+![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/triggerachievement.png)
 
-`if (ModLoader.IsModPresent("AchievementCore")) AchievementIDHolder.AchievementHandler.TriggerAchievement("yourUniqueID");`
+That's pretty much it! For any questions, message me on discord (Komornik#6780).
