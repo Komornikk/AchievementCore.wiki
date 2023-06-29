@@ -5,6 +5,7 @@
 First, download the mod itself and add it as a reference in your VisualStudio mod project:
 
 ![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_19.png)
+![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_38.png)
 
 Adding achievements is quite easy, make sure you have the **Mod_OnMenuLoad** set up.
 
