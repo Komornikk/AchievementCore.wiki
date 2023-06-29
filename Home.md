@@ -21,5 +21,6 @@ Simple enough, right? Now, it'd be good to trigger your achievement so it's not 
 
 One more thing, if you want your mod to not crash when AchievementCore is not present, you need to do a check before any AchievementCore related stuff.
 It's as simple, as this: `if (ModLoader.IsModPresent("AchievementCore") //anything AchievementCore related`
+Remember to also put any Achievement variables etc. inside of this condition.
 
 That's pretty much it! For any questions, message me on discord (komorr).
