@@ -1,4 +1,4 @@
-### OUTDATED, CONTACT ME ON DISCORD FOR HELP (nickname: komorr)
+# OUTDATED, CONTACT ME ON DISCORD FOR HELP (nickname: komorr)
 
 
 # Welcome to the AchievementCore wiki!
