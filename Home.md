@@ -1,3 +1,6 @@
+**# OUTDATED, CONTACT ME ON DISCORD FOR HELP (nickname: komorr)**
+
+
 # Welcome to the AchievementCore wiki!
 
 ## Welcome fellow modder! Do you want your mods to have achievements? Well, you're in the right place.
