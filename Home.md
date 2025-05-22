@@ -1,6 +1,3 @@
-# OUTDATED, CONTACT ME ON DISCORD FOR HELP (nickname: komorr)
-
-
 # Welcome to the AchievementCore wiki!
 
 ## Welcome fellow modder! Do you want your mods to have achievements? Well, you're in the right place.
@@ -14,13 +11,15 @@ Adding achievements is quite easy, make sure you have the **Mod_OnMenuLoad** set
 
 ![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/Screenshot_20.png)
 
-After you do that, navigate to the **Mod_OnMenuLoad** function, and add the following:
+After you do that, navigate to the **Mod_OnMenuLoad** function, and use:
 
-![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/achievementcreation.png)
+`Achievement.CreateAchievement(string achievementID, string mod_name, string name, string description, Sprite icon, bool hidden);`
 
-Simple enough, right? Now, it'd be good to trigger your achievement so it's not locked forever. To do that, you have to do this:
+to create an achievement. the `hidden` bool and `icon` Sprite is not required.
 
-![image](https://github.com/Komornikk/AchievementCore/blob/master/wiki_images/triggerachievement.png)
+Simple enough, right? Now, it'd be good to trigger your achievement so it's not locked forever. To do that, you have to use:
+
+`Achievement.TriggerAchievement(string id);`
 
 One more thing, if you want your mod to not crash when AchievementCore is not present, you need to do a check before any AchievementCore related stuff.
 It's as simple, as this: `if (ModLoader.IsModPresent("AchievementCore") //anything AchievementCore related`
